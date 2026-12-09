@@ -1,0 +1,8 @@
+streamlit>=1.30
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+python-docx
+pytest
